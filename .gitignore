@@ -1,0 +1,25 @@
+# Airflow (local Docker)
+logs/
+airflow.db
+
+# Local env (AIRFLOW_UID, overrides)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
